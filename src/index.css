@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-secondary text-white font-sans antialiased overflow-x-hidden cursor-none; /* Hide default cursor */
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/5 backdrop-blur-lg border border-white/10 shadow-xl;
+  }
+
+  .luxury-card {
+    @apply bg-secondary border border-primary/20 hover:border-primary/50 transition-all duration-300;
+  }
+
+  .luxury-text {
+    font-family: "Playfair Display", serif;
+  }
+
+  .gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-white via-primary to-white;
+  }
+
+  .shadow-glow {
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+  }
+}
